@@ -51,8 +51,8 @@ Training and validation accuracy both improved consistently, reaching approximat
 ## Repository Structure
 
 ```
-brain-tumor-classification/
-├── brain_tumor_cnn.ipynb
+brain-tumor-cnn/
+├── dcnn_.ipynb
 ├── results/
 │   ├── sample_predictions.png
 │   └── training_performance.png
